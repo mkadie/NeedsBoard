@@ -1,0 +1,30 @@
+[Unit]
+Description=T-Rex Talker (Blinka kiosk)
+# Owns tty1 so SDL/KMSDRM can become DRM master. Disable getty@tty1 when enabling
+# this (see INSTALL.md): sudo systemctl disable getty@tty1
+After=multi-user.target
+Conflicts=getty@tty1.service
+
+[Service]
+Type=simple
+User=__USER__
+# PAMName=login gives a real logind session so the process gets seat0 / DRM access.
+PAMName=login
+TTYPath=/dev/tty1
+StandardInput=tty
+StandardOutput=journal
+StandardError=journal
+WorkingDirectory=__DIR__
+Environment=SDL_VIDEODRIVER=kmsdrm
+# Unbuffered so prints land in the journal live (python buffers non-tty stdout).
+Environment=PYTHONUNBUFFERED=1
+# If the screen stays black, the HDMI connector may be DRM device index 1:
+#Environment=SDL_KMSDRM_DEVICE_INDEX=1
+# Full app (PI_BLINKA variant). For the standalone HDMI+keyboard smoke test,
+# swap to:  ExecStart=__DIR__/.venv/bin/python pi_blinka/code.py  (WorkingDirectory=__DIR__/pi_blinka)
+ExecStart=__DIR__/.venv/bin/python pi_blinka/run_app.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
