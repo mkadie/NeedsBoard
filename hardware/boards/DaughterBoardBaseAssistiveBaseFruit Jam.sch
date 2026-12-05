@@ -14008,74 +14008,94 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <description>T-Rex Talker 3.1 local parts</description>
 <packages>
 <package name="MA05-2_AUDIO">
-<description>2x5 pin header, 2.54 mm. Pads 1-6 match MA03-2; 7/8 outside the line-out end, 9/10 outside the speaker end.</description>
-<wire x1="-5.715" y1="2.54" x2="-4.445" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-5.715" y1="-2.54" x2="-4.445" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="-4.445" y1="2.54" x2="-3.81" y2="1.905" width="0.1524" layer="21"/>
-<wire x1="-4.445" y1="-2.54" x2="-3.81" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="-6.35" y1="1.905" x2="-5.715" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-6.35" y1="-1.905" x2="-5.715" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="-3.175" y1="2.54" x2="-1.905" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-3.175" y1="-2.54" x2="-1.905" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="-1.905" y1="2.54" x2="-1.27" y2="1.905" width="0.1524" layer="21"/>
-<wire x1="-1.905" y1="-2.54" x2="-1.27" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="-3.81" y1="1.905" x2="-3.175" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-3.81" y1="-1.905" x2="-3.175" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="-0.635" y1="2.54" x2="0.635" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-0.635" y1="-2.54" x2="0.635" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="0.635" y1="2.54" x2="1.27" y2="1.905" width="0.1524" layer="21"/>
-<wire x1="0.635" y1="-2.54" x2="1.27" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="1.905" x2="-0.635" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="-1.905" x2="-0.635" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="1.905" y1="2.54" x2="3.175" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="1.905" y1="-2.54" x2="3.175" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="3.175" y1="2.54" x2="3.81" y2="1.905" width="0.1524" layer="21"/>
-<wire x1="3.175" y1="-2.54" x2="3.81" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="1.905" x2="1.905" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="-1.905" x2="1.905" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="4.445" y1="2.54" x2="5.715" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="4.445" y1="-2.54" x2="5.715" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="5.715" y1="2.54" x2="6.35" y2="1.905" width="0.1524" layer="21"/>
-<wire x1="5.715" y1="-2.54" x2="6.35" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="3.81" y1="1.905" x2="4.445" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="3.81" y1="-1.905" x2="4.445" y2="-2.54" width="0.1524" layer="21"/>
-<wire x1="-6.35" y1="1.905" x2="-6.35" y2="-1.905" width="0.1524" layer="21"/>
-<wire x1="6.35" y1="1.905" x2="6.35" y2="-1.905" width="0.1524" layer="21"/>
+<description>2x5 header, 2.54 mm. Pads 1-6 match MA03-2; 7-10 continue past 5/6.</description>
+<wire x1="-3.81" y1="-2.54" x2="8.89" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="8.89" y1="-2.54" x2="8.89" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="8.89" y1="2.54" x2="-3.81" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-3.81" y1="2.54" x2="-3.81" y2="-2.54" width="0.1524" layer="21"/>
 <pad name="1" x="-2.54" y="-1.27" drill="1.016"/>
-<pad name="3" x="0" y="-1.27" drill="1.016" shape="octagon"/>
-<pad name="5" x="2.54" y="-1.27" drill="1.016" shape="octagon"/>
-<pad name="7" x="-5.08" y="-1.27" drill="1.016" shape="octagon"/>
-<pad name="9" x="5.08" y="-1.27" drill="1.016" shape="octagon"/>
-<pad name="2" x="-2.54" y="1.27" drill="1.016" shape="octagon"/>
-<pad name="4" x="0" y="1.27" drill="1.016" shape="octagon"/>
-<pad name="6" x="2.54" y="1.27" drill="1.016" shape="octagon"/>
-<pad name="8" x="-5.08" y="1.27" drill="1.016" shape="octagon"/>
-<pad name="10" x="5.08" y="1.27" drill="1.016" shape="octagon"/>
-<text x="-0.635" y="-4.191" size="1.27" layer="21" ratio="10">1</text>
-<text x="-6.985" y="-4.191" size="1.27" layer="21" ratio="10">7</text>
-<text x="6.604" y="0.635" size="1.27" layer="21" ratio="10">10</text>
-<text x="-6.35" y="2.921" size="1.27" layer="25" ratio="10">&gt;NAME</text>
-<text x="-1.27" y="-4.191" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
 <rectangle x1="-2.794" y1="-1.524" x2="-2.286" y2="-1.016" layer="51"/>
-<rectangle x1="-0.254" y1="-1.524" x2="0.254" y2="-1.016" layer="51"/>
-<rectangle x1="2.286" y1="-1.524" x2="2.794" y2="-1.016" layer="51"/>
+<pad name="2" x="-2.54" y="1.27" drill="1.016" shape="octagon"/>
 <rectangle x1="-2.794" y1="1.016" x2="-2.286" y2="1.524" layer="51"/>
+<pad name="3" x="0" y="-1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="-0.254" y1="-1.524" x2="0.254" y2="-1.016" layer="51"/>
+<pad name="4" x="0" y="1.27" drill="1.016" shape="octagon"/>
 <rectangle x1="-0.254" y1="1.016" x2="0.254" y2="1.524" layer="51"/>
+<pad name="5" x="2.54" y="-1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="2.286" y1="-1.524" x2="2.794" y2="-1.016" layer="51"/>
+<pad name="6" x="2.54" y="1.27" drill="1.016" shape="octagon"/>
 <rectangle x1="2.286" y1="1.016" x2="2.794" y2="1.524" layer="51"/>
-<rectangle x1="-5.334" y1="-1.524" x2="-4.826" y2="-1.016" layer="51"/>
-<rectangle x1="-5.334" y1="1.016" x2="-4.826" y2="1.524" layer="51"/>
+<pad name="7" x="5.08" y="-1.27" drill="1.016" shape="octagon"/>
 <rectangle x1="4.826" y1="-1.524" x2="5.334" y2="-1.016" layer="51"/>
+<pad name="8" x="5.08" y="1.27" drill="1.016" shape="octagon"/>
 <rectangle x1="4.826" y1="1.016" x2="5.334" y2="1.524" layer="51"/>
+<pad name="9" x="7.62" y="-1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="7.366" y1="-1.524" x2="7.874" y2="-1.016" layer="51"/>
+<pad name="10" x="7.62" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="7.366" y1="1.016" x2="7.874" y2="1.524" layer="51"/>
+<text x="-3.175" y="-4.191" size="1.27" layer="21" ratio="10">1</text>
+<text x="9.144" y="0.635" size="1.27" layer="21" ratio="10">10</text>
+<text x="-3.81" y="2.921" size="1.27" layer="25" ratio="10">&gt;NAME</text>
+<text x="1.27" y="-4.191" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
+</package>
+<package name="MA20">
+<description>1x20 header, 2.54 mm. Pads 1-17 match SSIRacing MA17.</description>
+<wire x1="0" y1="0" x2="50.8" y2="0" width="0.1524" layer="21"/>
+<wire x1="50.8" y1="0" x2="50.8" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="50.8" y1="2.54" x2="0" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="0" y1="2.54" x2="0" y2="0" width="0.1524" layer="21"/>
+<pad name="1" x="1.27" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="1.016" y1="1.016" x2="1.524" y2="1.524" layer="51"/>
+<pad name="2" x="3.81" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="3.556" y1="1.016" x2="4.064" y2="1.524" layer="51"/>
+<pad name="3" x="6.35" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="6.096" y1="1.016" x2="6.604" y2="1.524" layer="51"/>
+<pad name="4" x="8.89" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="8.636" y1="1.016" x2="9.144" y2="1.524" layer="51"/>
+<pad name="5" x="11.43" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="11.176" y1="1.016" x2="11.684" y2="1.524" layer="51"/>
+<pad name="6" x="13.97" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="13.716" y1="1.016" x2="14.224" y2="1.524" layer="51"/>
+<pad name="7" x="16.51" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="16.256" y1="1.016" x2="16.764" y2="1.524" layer="51"/>
+<pad name="8" x="19.05" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="18.796" y1="1.016" x2="19.304" y2="1.524" layer="51"/>
+<pad name="9" x="21.59" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="21.336" y1="1.016" x2="21.844" y2="1.524" layer="51"/>
+<pad name="10" x="24.13" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="23.876" y1="1.016" x2="24.384" y2="1.524" layer="51"/>
+<pad name="11" x="26.67" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="26.416" y1="1.016" x2="26.924" y2="1.524" layer="51"/>
+<pad name="12" x="29.21" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="28.956" y1="1.016" x2="29.464" y2="1.524" layer="51"/>
+<pad name="13" x="31.75" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="31.496" y1="1.016" x2="32.004" y2="1.524" layer="51"/>
+<pad name="14" x="34.29" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="34.036" y1="1.016" x2="34.544" y2="1.524" layer="51"/>
+<pad name="15" x="36.83" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="36.576" y1="1.016" x2="37.084" y2="1.524" layer="51"/>
+<pad name="16" x="39.37" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="39.116" y1="1.016" x2="39.624" y2="1.524" layer="51"/>
+<pad name="17" x="41.91" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="41.656" y1="1.016" x2="42.164" y2="1.524" layer="51"/>
+<pad name="18" x="44.45" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="44.196" y1="1.016" x2="44.704" y2="1.524" layer="51"/>
+<pad name="19" x="46.99" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="46.736" y1="1.016" x2="47.244" y2="1.524" layer="51"/>
+<pad name="20" x="49.53" y="1.27" drill="1.016" shape="octagon"/>
+<rectangle x1="49.276" y1="1.016" x2="49.784" y2="1.524" layer="51"/>
+<text x="0.762" y="-1.651" size="1.27" layer="21" ratio="10">1</text>
+<text x="50.673" y="4.064" size="1.27" layer="21" ratio="10" rot="R180">20</text>
+<text x="0" y="2.921" size="1.27" layer="25" ratio="10">&gt;NAME</text>
+<text x="5.08" y="-1.651" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
 </package>
 </packages>
 <symbols>
 <symbol name="MA05-2_AUDIO">
-<wire x1="3.81" y1="-7.62" x2="-3.81" y2="-7.62" width="0.4064" layer="94"/>
-<wire x1="-3.81" y1="7.62" x2="-3.81" y2="-7.62" width="0.4064" layer="94"/>
-<wire x1="3.81" y1="-7.62" x2="3.81" y2="7.62" width="0.4064" layer="94"/>
-<wire x1="-3.81" y1="7.62" x2="3.81" y2="7.62" width="0.4064" layer="94"/>
-<wire x1="1.27" y1="-5.08" x2="2.54" y2="-5.08" width="0.6096" layer="94"/>
-<wire x1="-2.54" y1="-5.08" x2="-1.27" y2="-5.08" width="0.6096" layer="94"/>
+<wire x1="-3.81" y1="-5.08" x2="3.81" y2="-5.08" width="0.4064" layer="94"/>
+<wire x1="3.81" y1="-5.08" x2="3.81" y2="10.16" width="0.4064" layer="94"/>
+<wire x1="3.81" y1="10.16" x2="-3.81" y2="10.16" width="0.4064" layer="94"/>
+<wire x1="-3.81" y1="10.16" x2="-3.81" y2="-5.08" width="0.4064" layer="94"/>
 <wire x1="1.27" y1="-2.54" x2="2.54" y2="-2.54" width="0.6096" layer="94"/>
 <wire x1="-2.54" y1="-2.54" x2="-1.27" y2="-2.54" width="0.6096" layer="94"/>
 <wire x1="1.27" y1="0" x2="2.54" y2="0" width="0.6096" layer="94"/>
@@ -14084,23 +14104,74 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <wire x1="-2.54" y1="2.54" x2="-1.27" y2="2.54" width="0.6096" layer="94"/>
 <wire x1="1.27" y1="5.08" x2="2.54" y2="5.08" width="0.6096" layer="94"/>
 <wire x1="-2.54" y1="5.08" x2="-1.27" y2="5.08" width="0.6096" layer="94"/>
-<text x="-3.81" y="-10.16" size="1.778" layer="96">&gt;VALUE</text>
-<text x="-3.81" y="8.382" size="1.778" layer="95">&gt;NAME</text>
+<wire x1="1.27" y1="7.62" x2="2.54" y2="7.62" width="0.6096" layer="94"/>
+<wire x1="-2.54" y1="7.62" x2="-1.27" y2="7.62" width="0.6096" layer="94"/>
+<text x="-3.81" y="-7.62" size="1.778" layer="96">&gt;VALUE</text>
+<text x="-3.81" y="10.922" size="1.778" layer="95">&gt;NAME</text>
 <pin name="1" x="7.62" y="-2.54" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
-<pin name="3" x="7.62" y="0" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
-<pin name="5" x="7.62" y="2.54" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
-<pin name="7" x="7.62" y="-5.08" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
-<pin name="9" x="7.62" y="5.08" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="2" x="-7.62" y="-2.54" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<pin name="3" x="7.62" y="0" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="4" x="-7.62" y="0" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<pin name="5" x="7.62" y="2.54" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
 <pin name="6" x="-7.62" y="2.54" visible="pad" length="middle" direction="pas" swaplevel="1"/>
-<pin name="8" x="-7.62" y="-5.08" visible="pad" length="middle" direction="pas" swaplevel="1"/>
-<pin name="10" x="-7.62" y="5.08" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<pin name="7" x="7.62" y="5.08" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
+<pin name="8" x="-7.62" y="5.08" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<pin name="9" x="7.62" y="7.62" visible="pad" length="middle" direction="pas" swaplevel="1" rot="R180"/>
+<pin name="10" x="-7.62" y="7.62" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+</symbol>
+<symbol name="MA20">
+<wire x1="3.81" y1="2.54" x2="7.62" y2="2.54" width="0.4064" layer="94"/>
+<wire x1="7.62" y1="2.54" x2="7.62" y2="-50.8" width="0.4064" layer="94"/>
+<wire x1="7.62" y1="-50.8" x2="3.81" y2="-50.8" width="0.4064" layer="94"/>
+<wire x1="3.81" y1="-50.8" x2="3.81" y2="2.54" width="0.4064" layer="94"/>
+<text x="11.43" y="5.08" size="1.778" layer="96" rot="R180">&gt;VALUE</text>
+<text x="11.43" y="-51.562" size="1.778" layer="95" rot="R180">&gt;NAME</text>
+<text x="1.778" y="0.762" size="1.27" layer="94">1</text>
+<wire x1="5.08" y1="0" x2="6.35" y2="0" width="0.6096" layer="94"/>
+<pin name="1" x="0" y="0" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-2.54" x2="6.35" y2="-2.54" width="0.6096" layer="94"/>
+<pin name="2" x="0" y="-2.54" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-5.08" x2="6.35" y2="-5.08" width="0.6096" layer="94"/>
+<pin name="3" x="0" y="-5.08" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-7.62" x2="6.35" y2="-7.62" width="0.6096" layer="94"/>
+<pin name="4" x="0" y="-7.62" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-10.16" x2="6.35" y2="-10.16" width="0.6096" layer="94"/>
+<pin name="5" x="0" y="-10.16" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-12.7" x2="6.35" y2="-12.7" width="0.6096" layer="94"/>
+<pin name="6" x="0" y="-12.7" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-15.24" x2="6.35" y2="-15.24" width="0.6096" layer="94"/>
+<pin name="7" x="0" y="-15.24" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-17.78" x2="6.35" y2="-17.78" width="0.6096" layer="94"/>
+<pin name="8" x="0" y="-17.78" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-20.32" x2="6.35" y2="-20.32" width="0.6096" layer="94"/>
+<pin name="9" x="0" y="-20.32" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-22.86" x2="6.35" y2="-22.86" width="0.6096" layer="94"/>
+<pin name="10" x="0" y="-22.86" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-25.4" x2="6.35" y2="-25.4" width="0.6096" layer="94"/>
+<pin name="11" x="0" y="-25.4" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-27.94" x2="6.35" y2="-27.94" width="0.6096" layer="94"/>
+<pin name="12" x="0" y="-27.94" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-30.48" x2="6.35" y2="-30.48" width="0.6096" layer="94"/>
+<pin name="13" x="0" y="-30.48" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-33.02" x2="6.35" y2="-33.02" width="0.6096" layer="94"/>
+<pin name="14" x="0" y="-33.02" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-35.56" x2="6.35" y2="-35.56" width="0.6096" layer="94"/>
+<pin name="15" x="0" y="-35.56" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-38.1" x2="6.35" y2="-38.1" width="0.6096" layer="94"/>
+<pin name="16" x="0" y="-38.1" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-40.64" x2="6.35" y2="-40.64" width="0.6096" layer="94"/>
+<pin name="17" x="0" y="-40.64" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-43.18" x2="6.35" y2="-43.18" width="0.6096" layer="94"/>
+<pin name="18" x="0" y="-43.18" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-45.72" x2="6.35" y2="-45.72" width="0.6096" layer="94"/>
+<pin name="19" x="0" y="-45.72" visible="pad" length="middle" direction="pas" swaplevel="1"/>
+<wire x1="5.08" y1="-48.26" x2="6.35" y2="-48.26" width="0.6096" layer="94"/>
+<pin name="20" x="0" y="-48.26" visible="pad" length="middle" direction="pas" swaplevel="1"/>
 </symbol>
 </symbols>
 <devicesets>
-<deviceset name="MA05-2_AUDIO" prefix="SV" uservalue="yes">
-<description>AUDIO header, 2x5. MA03-2 plus mic/spare columns (T-Rex Talker 3.1).</description>
+<deviceset name="MA05-2_AUDIO" uservalue="yes">
+<description>AUDIO header 2x5 (T-Rex Talker 3.1)</description>
 <gates>
 <gate name="1" symbol="MA05-2_AUDIO" x="0" y="0"/>
 </gates>
@@ -14117,6 +14188,41 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <connect gate="1" pin="8" pad="8"/>
 <connect gate="1" pin="9" pad="9"/>
 <connect gate="1" pin="10" pad="10"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="MA20" uservalue="yes">
+<description>Expansion header 1x20 (T-Rex Talker 3.1)</description>
+<gates>
+<gate name="G$1" symbol="MA20" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="MA20">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+<connect gate="G$1" pin="9" pad="9"/>
+<connect gate="G$1" pin="10" pad="10"/>
+<connect gate="G$1" pin="11" pad="11"/>
+<connect gate="G$1" pin="12" pad="12"/>
+<connect gate="G$1" pin="13" pad="13"/>
+<connect gate="G$1" pin="14" pad="14"/>
+<connect gate="G$1" pin="15" pad="15"/>
+<connect gate="G$1" pin="16" pad="16"/>
+<connect gate="G$1" pin="17" pad="17"/>
+<connect gate="G$1" pin="18" pad="18"/>
+<connect gate="G$1" pin="19" pad="19"/>
+<connect gate="G$1" pin="20" pad="20"/>
 </connects>
 <technologies>
 <technology name=""/>
@@ -14329,7 +14435,7 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <part name="U$3" library="ModifidiedCon" library_urn="urn:adsk.wipprod:fs.file:vf.4TXDAZ3qRxS9fWAHjiZTdw" deviceset="SEESAW_TINY" device=""/>
 <part name="U$4" library="ModifidiedCon" library_urn="urn:adsk.wipprod:fs.file:vf.4TXDAZ3qRxS9fWAHjiZTdw" deviceset="MA16-2" device=""/>
 <part name="AUDIO" library="trex_v31" deviceset="MA05-2_AUDIO" device="" value="MA05-2"/>
-<part name="U$5" library="SSIRacing" library_urn="urn:adsk.wipprod:fs.file:vf.nzha5Uj6TKmiiAYUI8hkVw" deviceset="MA17-1" device=""/>
+<part name="U$5" library="trex_v31" deviceset="MA20" device="" value="MA20-1"/>
 <part name="CLOSE_4_BARE_BOARD" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NC_PASTE" device="_NO-SILK" package3d_urn="urn:adsk.eagle:package:39283/1"/>
 <part name="U$6" library="SSIRacing" library_urn="urn:adsk.wipprod:fs.file:vf.nzha5Uj6TKmiiAYUI8hkVw" deviceset="MA14-1" device=""/>
 </parts>
@@ -14413,7 +14519,7 @@ Hi Power Amp</text>
 </instance>
 <instance part="U$5" gate="G$1" x="109.22" y="27.94" smashed="yes">
 <attribute name="VALUE" x="120.65" y="33.02" size="1.778" layer="96" rot="R180"/>
-<attribute name="NAME" x="120.65" y="-16.002" size="1.778" layer="95" rot="R180"/>
+<attribute name="NAME" x="120.65" y="-23.62" size="1.778" layer="95" rot="R180"/>
 </instance>
 <instance part="CLOSE_4_BARE_BOARD" gate="G$1" x="137.16" y="106.68" smashed="yes">
 <attribute name="NAME" x="137.16" y="110.236" size="1.778" layer="95" font="vector" align="center"/>
@@ -15053,25 +15159,40 @@ Hi Power Amp</text>
 <pinref part="U$3" gate="G$1" pin="5"/>
 </segment>
 </net>
-<net name="D5/MIC_DATA" class="0">
-<segment>
-<pinref part="AUDIO" gate="1" pin="7"/>
-<wire x1="20.32" y1="-2.54" x2="10.16" y2="-2.54" width="0.1524" layer="91"/>
-<label x="10.16" y="-2.54" size="1.27" layer="95"/>
-</segment>
-</net>
 <net name="D4/MIC_CLK" class="0">
 <segment>
+<pinref part="U$5" gate="G$1" pin="18"/>
+<wire x1="109.22" y1="-15.24" x2="78.74" y2="-15.24" width="0.1524" layer="91"/>
+<label x="86.36" y="-15.24" size="1.27" layer="95"/>
+</segment>
+<segment>
+<pinref part="AUDIO" gate="1" pin="7"/>
+<wire x1="20.32" y1="-12.7" x2="10.16" y2="-12.7" width="0.1524" layer="91"/>
+<label x="12.7" y="-12.7" size="1.27" layer="95"/>
+</segment>
+</net>
+<net name="D5/MIC_DATA" class="0">
+<segment>
+<pinref part="U$5" gate="G$1" pin="19"/>
+<wire x1="109.22" y1="-17.78" x2="78.74" y2="-17.78" width="0.1524" layer="91"/>
+<label x="86.36" y="-17.78" size="1.27" layer="95"/>
+</segment>
+<segment>
 <pinref part="AUDIO" gate="1" pin="8"/>
-<wire x1="35.56" y1="-2.54" x2="45.72" y2="-2.54" width="0.1524" layer="91"/>
-<label x="45.72" y="-2.54" size="1.27" layer="95" align="bottom-right"/>
+<wire x1="35.56" y1="-12.7" x2="45.72" y2="-12.7" width="0.1524" layer="91"/>
+<label x="43.18" y="-12.7" size="1.27" layer="95" align="bottom-right"/>
 </segment>
 </net>
 <net name="D3/SPARE_IO" class="0">
 <segment>
+<pinref part="U$5" gate="G$1" pin="20"/>
+<wire x1="109.22" y1="-20.32" x2="78.74" y2="-20.32" width="0.1524" layer="91"/>
+<label x="86.36" y="-20.32" size="1.27" layer="95"/>
+</segment>
+<segment>
 <pinref part="AUDIO" gate="1" pin="9"/>
-<wire x1="20.32" y1="-12.7" x2="10.16" y2="-12.7" width="0.1524" layer="91"/>
-<label x="10.16" y="-12.7" size="1.27" layer="95"/>
+<wire x1="20.32" y1="-15.24" x2="10.16" y2="-15.24" width="0.1524" layer="91"/>
+<label x="12.7" y="-15.24" size="1.27" layer="95"/>
 </segment>
 </net>
 </nets>
