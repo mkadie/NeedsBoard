@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>T-Rex Talker 3.1 base board pin map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--text-primary:#1f1e1d;--text-secondary:#5f5e5a;--text-muted:#888780;--border:rgba(0,0,0,.1);--border-strong:rgba(0,0,0,.25);--border-stronger:rgba(0,0,0,.45);--bg-neutral:#f1efe8;--bg:#fff;--radius:8px;--font-mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--text-primary:#ecebe7;--text-secondary:#b4b2a9;--text-muted:#888780;--border:rgba(255,255,255,.1);--border-strong:rgba(255,255,255,.25);--border-stronger:rgba(255,255,255,.45);--bg-neutral:#2c2c2a;--bg:#1a1a19}}
+body{margin:0;padding:24px;background:var(--bg);color:var(--text-primary);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+.sub{color:var(--text-secondary);font-size:14px;margin:0 0 16px}
+.ts{fill:var(--text-secondary);font-size:12px}
+.th{fill:var(--text-primary);font-size:14px;font-weight:500}
+.pad{cursor:pointer;stroke-width:.8}
+.pad:hover,.pad.sel{stroke-width:2.2}
+.c-green>rect{fill:#EAF3DE;stroke:#3B6D11}.c-green>text{fill:#27500A}
+.c-gray>rect{fill:#F1EFE8;stroke:#5F5E5A}.c-gray>text{fill:#444441}
+.c-coral>rect{fill:#FAECE7;stroke:#993C1D}.c-coral>text{fill:#712B13}
+.c-amber>rect{fill:#FAEEDA;stroke:#854F0B}.c-amber>text{fill:#633806}
+.c-purple>rect{fill:#EEEDFE;stroke:#534AB7}.c-purple>text{fill:#3C3489}
+.c-teal>rect{fill:#E1F5EE;stroke:#0F6E56}.c-teal>text{fill:#085041}
+.c-blue>rect{fill:#E6F1FB;stroke:#185FA5}.c-blue>text{fill:#0C447C}
+.c-pink>rect{fill:#FBEAF0;stroke:#993556}.c-pink>text{fill:#72243E}
+@media (prefers-color-scheme:dark){
+.c-green>rect{fill:#27500A;stroke:#C0DD97}.c-green>text{fill:#EAF3DE}
+.c-gray>rect{fill:#444441;stroke:#D3D1C7}.c-gray>text{fill:#F1EFE8}
+.c-coral>rect{fill:#712B13;stroke:#F5C4B3}.c-coral>text{fill:#FAECE7}
+.c-amber>rect{fill:#633806;stroke:#FAC775}.c-amber>text{fill:#FAEEDA}
+.c-purple>rect{fill:#3C3489;stroke:#CECBF6}.c-purple>text{fill:#EEEDFE}
+.c-teal>rect{fill:#085041;stroke:#9FE1CB}.c-teal>text{fill:#E1F5EE}
+.c-blue>rect{fill:#0C447C;stroke:#B5D4F4}.c-blue>text{fill:#E6F1FB}
+.c-pink>rect{fill:#72243E;stroke:#F4C0D1}.c-pink>text{fill:#FBEAF0}}
+.chip{display:inline-flex;gap:6px;align-items:baseline;font-size:12px;padding:3px 8px;border-radius:6px;margin:0 4px 4px 0;cursor:pointer;border:0.5px solid transparent}
+.chip:hover{border-color:var(--border-strong)}
+.lg{display:inline-flex;align-items:center;gap:6px;margin-right:14px;font-size:12px;color:var(--text-secondary)}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+</style>
+</head>
+<body>
+<main>
+<h1>T-Rex Talker 3.1 base board pin map</h1>
+<p class="sub">Top view, to scale, from <code>boards/AssistiveBaseFruit JamCompatible.brd</code>. AUDIO header is 2x5 with the mic pins fed from RP2350 GPIO3/4/5. The boot button BTN0 overlaps AUDIO 9/10 and must move. See <code>v3.1_audio_header.md</code>.</p>
+<div id="legend" style="margin:.25rem 0 .5rem"></div>
+<svg id="b" width="100%" viewBox="0 0 680 450" role="img"><title>Base board pin layout, v3.1</title><desc>Top view of the 85.7 by 54 mm Fruit Jam-compatible base board with connector pads drawn to scale.</desc></svg>
+<div id="info" style="min-height:48px;padding:10px 14px;border-radius:var(--radius);background:var(--bg-neutral);font-size:14px;margin:.5rem 0 1rem;color:var(--text-secondary)">Hover or tap a pad to see its pin and net.</div>
+<div id="lists"></div>
+</main>
+<script>
+const D={"pads":{"U$3":[["32",23.81,8.26,"5.0V"],["30",26.35,8.26,"3.3V"],["28",28.89,8.26,"GND"],["26",31.43,8.26,"!RESET"],["24",33.97,8.26,"PERIPH_RST"],["22",36.51,8.26,"SCK"],["20",39.05,8.26,"MISO"],["18",41.59,8.26,"MOSI"],["16",44.13,8.26,"USBH_D+"],["14",46.67,8.26,"USBH_D-"],["12",49.21,8.26,"USBBOOT/BUTTON1"],["10",51.75,8.26,"SDA"],["8",54.29,8.26,"SCL"],["6",56.83,8.26,"GND"],["4",59.37,8.26,"3.3V"],["2",61.91,8.26,"5.0V"],["31",23.81,10.8,"5.0V"],["29",26.35,10.8,"3.3V"],["27",28.89,10.8,"GND"],["25",31.43,10.8,"A1"],["23",33.97,10.8,"A2"],["21",36.51,10.8,"A3"],["19",39.05,10.8,"A4"],["17",41.59,10.8,"A5"],["15",44.13,10.8,"D6"],["13",46.67,10.8,"D7"],["11",49.21,10.8,"D8/ROT_A"],["9",51.75,10.8,"D9/ROT_B"],["7",54.29,10.8,"D10/ROT_BUTTON"],["5",56.83,10.8,"GND"],["3",59.37,10.8,"3.3V"],["1",61.91,10.8,"5.0V"]],"AUDIO":[["1",66.93,8.26,"OUTL"],["3",69.47,8.26,"OUTR"],["5",72.01,8.26,"SPKP"],["7",74.55,8.26,"D4/MIC_CLK"],["9",77.09,8.26,"D3/SPARE_IO"],["2",66.93,10.79,"MICDET"],["4",69.47,10.79,"NEOPIX"],["6",72.01,10.79,"SPKN"],["8",74.55,10.79,"D5/MIC_DATA"],["10",77.09,10.79,""]],"CONN1":[["MT1",84.48,16.01,"GND"],["1",80.58,17.31,"GND"],["2",80.58,18.31,"3.3V"],["3",80.58,19.31,"SDA"],["4",80.58,20.31,"SCL"],["MT2",84.48,21.61,"GND"]],"X8":[["6",77.21,42.33,"OUTL"],["5",70.01,42.83,"OUTR"],["4",77.21,44.53,"OUTL"],["3",70.01,48.33,"OUTR"],["2",76.11,51.68,"GND"],["1",70.66,51.78,"MICDET"]],"DEBUG":[["1",23.0,34.19,"SWCLK"],["2",24.0,34.19,"GND"],["3",25.0,34.19,"SWDIO"],["MT2",21.7,36.24,"GND"],["MT1",26.3,36.24,"GND"]],"BTN0":[["A",77.05,9.43,"GND"],["A'",83.85,9.43,"GND"],["B",77.05,13.43,"USBBOOT/BUTTON1"],["B'",83.85,13.43,"USBBOOT/BUTTON1"]],"SW1":[["A",1.87,9.43,"GND"],["A'",8.67,9.43,"GND"],["B",1.87,13.43,"!RESET"],["B'",8.67,13.43,"!RESET"]],"SW2":[["MNT2",58.4,50.29,"GND"],["T1",60.55,50.29,"GND"],["P",62.55,50.29,"PWR_SWITCH"],["T2",64.55,50.29,"N$3"],["MNT1",66.7,50.29,"GND"]]},"boxes":{"X4":[37.76,25.51,47.95,35.71],"U4":[67.77,26.49,72.57,31.29],"X3":[38.54,47.7,47.18,52.45],"X1":[21.96,38.35,35.16,52.35],"U6":[39.93,14.16,46.56,17.97],"U3":[30.09,14.35,36.72,18.16],"U2":[56.9,30.39,58.8,32.99],"U5":[60.84,30.58,62.74,33.18],"Y1":[44.71,41.34,45.96,42.99],"Q3":[36.64,40.72,38.54,42.72]},"mic":[["1",47.95,26.81,"D4/MIC_CLK"],["2",47.95,27.21,"D5/MIC_DATA"],["80",46.66,25.51,"D3/SPARE_IO"]]};
+const W=85.725,H=53.975,S=7.2,OX=22,OY=24;
+const X=x=>OX+x*S, Y=y=>OY+(H-y)*S;
+const meta={"U$3":["Daughterboard socket, 2x16",42.9,13.6],"AUDIO":["AUDIO header, 2x5 (new in 3.1)",70.5,13.6],"CONN1":["STEMMA QT (I2C)",78.6,23.4],"X8":["Audio jack (TRRS)",73.6,40.0],"DEBUG":["SWD debug",24.0,38.2],"BTN0":["Boot button, 6 mm tact",80.4,15.4],"SW1":["Reset button, 6 mm tact",5.3,15.4],"SW2":["Power switch",62.5,47.4]};
+const boxName={"X4":"RP2350B","U4":"TLV320 DAC","X3":"USB-C","X1":"microSD","U6":"Flash","U3":"PSRAM"};
+const cats=[
+["New 3.1 mic pins","c-green",n=>/MIC_|SPARE_IO/.test(n)],
+["Ground","c-gray",n=>n==="GND"],
+["Power","c-coral",n=>/^(5\.0V|3\.3V|PWR_SWITCH)/.test(n)],
+["Audio","c-amber",n=>/^(OUTL|OUTR|MICDET|SPKP|SPKN)$/.test(n)],
+["Display / SPI","c-purple",n=>/^(SCK|MOSI|MISO|A[1-3])$/.test(n)],
+["I2C / NeoPixel","c-teal",n=>/^(SDA|SCL|NEOPIX)$/.test(n)],
+["Buttons / encoder / GPIO","c-blue",n=>/BUTTON|ROT_|^A[45]$|^D[67]$|RESET|USBH|SW/.test(n)],
+["Other / unconnected","c-pink",n=>true]];
+const cat=n=>cats.find(c=>c[2](n));
+const sw={"c-green":"#97C459","c-gray":"#B4B2A9","c-coral":"#F0997B","c-amber":"#EF9F27","c-purple":"#AFA9EC","c-teal":"#5DCAA5","c-blue":"#85B7EB","c-pink":"#ED93B1"};
+document.getElementById('legend').innerHTML=cats.map(c=>`<span class="lg"><span class="sw" style="background:${sw[c[1]]}"></span>${c[0]}</span>`).join('')+`<span class="lg"><span class="sw" style="border:1.5px solid #E24B4A"></span>Collision to fix</span>`;
+const ns="http://www.w3.org/2000/svg",svg=document.getElementById('b');
+const el=(t,a,p=svg)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+el('rect',{x:X(0),y:Y(H),width:W*S,height:H*S,rx:36,fill:"none",stroke:"var(--border-stronger)","stroke-width":1});
+const t1=el('text',{x:X(1.5),y:Y(H)-8,class:"ts"});t1.textContent="Board edge 85.7 x 54.0 mm, top view (unchanged)";
+for(const k in D.boxes){const [a,b,c,d]=D.boxes[k];const pad=k==="X4"?0.4:0.6;
+ el('rect',{x:X(a-pad),y:Y(d+pad),width:(c-a+2*pad)*S,height:(d-b+2*pad)*S,rx:3,fill:"var(--bg-neutral)",stroke:"var(--border-strong)","stroke-width":.6});
+ if(boxName[k]){const tx=el('text',{x:X((a+c)/2),y:Y((b+d)/2),class:"ts","text-anchor":"middle","dominant-baseline":"central"});tx.textContent=boxName[k];}}
+const A=D.pads.AUDIO;
+for(const m of D.mic){const tgt=A.find(p=>p[3]===m[3]);
+ el('line',{x1:X(m[1]),y1:Y(m[2]),x2:X(tgt[1]),y2:Y(tgt[2]),stroke:"#639922","stroke-width":1.2,"stroke-dasharray":"5 3"});
+ el('circle',{cx:X(m[1]),cy:Y(m[2]),r:3,fill:"#639922"});}
+const gl=el("text",{x:X(49.5),y:Y(36.6),class:"ts"});gl.textContent="GPIO3/4/5 airwires";
+const info=document.getElementById('info');let sel=null;
+function show(pn,p,r){if(sel)sel.classList.remove('sel');sel=r;r&&r.classList.add('sel');
+ const c=cat(p[3]);info.innerHTML=`<span style="color:var(--text-primary);font-weight:500">${pn} pin ${p[0]}</span> &nbsp;<span style="font-family:var(--font-mono);color:var(--text-primary)">${p[3]||"not connected"}</span><br><span style="font-size:12px">${meta[pn][0]} · ${c[0]}</span>`;}
+const reg={};
+for(const pn in D.pads){const P=D.pads[pn];const xs=P.map(p=>p[1]),ys=P.map(p=>p[2]);
+ const x0=Math.min(...xs)-1.6,x1=Math.max(...xs)+1.6,y0=Math.min(...ys)-1.6,y1=Math.max(...ys)+1.6;
+ const o=el('rect',{x:X(x0),y:Y(y1),width:(x1-x0)*S,height:(y1-y0)*S,rx:4,fill:"none",stroke:"var(--border-strong)","stroke-width":.6});
+ if(pn==="AUDIO"){o.setAttribute('stroke','#639922');o.setAttribute('stroke-width',1.4);}
+ if(pn==="BTN0"){o.setAttribute('stroke','#E24B4A');o.setAttribute('stroke-width',1.6);}
+ const lt=el('text',{x:X(meta[pn][1]),y:Y(meta[pn][2])+4,class:"th","text-anchor":"middle"});lt.textContent=pn;
+ for(const p of P){const c=cat(p[3]);const g=el('g',{class:c[1]});
+  const r=el('rect',{class:"pad",x:X(p[1])-6.5,y:Y(p[2])-6.5,width:13,height:13,rx:p[0]==="1"?1:6.5},g);
+  const tx=el('text',{x:X(p[1]),y:Y(p[2])+.5,"text-anchor":"middle","dominant-baseline":"central","pointer-events":"none",style:"font-size:11px"},g);tx.textContent=p[0].replace(/^(MNT|MT)/,'').replace(/'/,'');
+  r.addEventListener('mouseenter',()=>show(pn,p,r));r.addEventListener('click',()=>show(pn,p,r));reg[pn+":"+p[0]]=r;}}
+el('circle',{cx:X(77.07),cy:Y(8.85),r:16,fill:"none",stroke:"#E24B4A","stroke-width":1.4});
+const ct=el('text',{x:X(77.07),y:Y(4.2),class:"ts","text-anchor":"middle"});ct.textContent="BTN0 overlaps AUDIO 9/10";
+const nt=el('text',{x:X(1.5),y:Y(0)+22,class:"ts"});nt.textContent="Gray boxes = ICs (no pads shown). Square pad = pin 1. Dashed green = new mic airwires.";
+const L=document.getElementById('lists');
+for(const pn of ["AUDIO","U$3","CONN1","X8","BTN0"]){const P=D.pads[pn];
+ const rows=[...P].sort((a,b)=>(+a[0]||99)-(+b[0]||99));
+ const d=document.createElement('div');d.style.margin="0 0 12px";
+ d.innerHTML=`<div style="font-size:13px;font-weight:500;color:var(--text-primary);margin-bottom:6px">${pn} <span style="font-weight:400;color:var(--text-secondary)">· ${meta[pn][0]}</span></div>`+
+ rows.map(p=>{const c=cat(p[3]);return `<span class="chip" style="background:${sw[c[1]]}33" data-k="${pn}:${p[0]}"><span style="color:var(--text-secondary)">${p[0]}</span><span style="font-family:var(--font-mono);color:var(--text-primary)">${p[3]||"NC"}</span></span>`}).join('');
+ L.appendChild(d);}
+L.querySelectorAll('.chip').forEach(ch=>{const [pn,pin]=ch.dataset.k.split(':');const p=D.pads[pn].find(q=>q[0]===pin);
+ ch.addEventListener('mouseenter',()=>show(pn,p,reg[ch.dataset.k]));ch.addEventListener('click',()=>show(pn,p,reg[ch.dataset.k]));});
+</script>
+</body>
+</html>
