@@ -14,6 +14,7 @@ release.
 | `mspm0_seesaw/netlists/` | Netlist spreadsheets for that board, rev 1.0 (unsuffixed) through rev 4.0 |
 | `boards/` | Fusion/EAGLE `.sch` + `.brd` for the daughterboard and the Fruit Jam-compatible base. Git history holds the v3.0 (2026-06-17) export, then the 2026-12-05 export, then the 3.1 changes |
 | `v3.1_audio_header.md` | 3.1 change: PDM mic + spare on AUDIO (2x5) and U$5 (1x20) (pinout, GPIOs, what still needs routing) |
+| `v3.1_daughterboard_pinmap.html` | Interactive, to-scale pin map of the 3.1 daughterboard (open in a browser) |
 | `tools/add_audio_mic_pins.py` | Script that made the 3.1 mic change (AUDIO 2x5, U$5 1x20, daughterboard outline) in both board pairs |
 | `tools/check_sch_brd.py` | Schematic/board consistency check (parts, pad-to-net, classes) |
 
