@@ -9554,6 +9554,71 @@ W = angled&lt;p&gt;
 </package>
 </packages>
 </library>
+<library name="trex_v31">
+<description>T-Rex Talker 3.1 local parts</description>
+<packages>
+<package name="MA05-2_AUDIO">
+<description>2x5 pin header, 2.54 mm. Pads 1-6 match MA03-2; 7/8 outside the line-out end, 9/10 outside the speaker end.</description>
+<wire x1="-5.715" y1="2.54" x2="-4.445" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-5.715" y1="-2.54" x2="-4.445" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="-4.445" y1="2.54" x2="-3.81" y2="1.905" width="0.1524" layer="21"/>
+<wire x1="-4.445" y1="-2.54" x2="-3.81" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="-6.35" y1="1.905" x2="-5.715" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-6.35" y1="-1.905" x2="-5.715" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="-3.175" y1="2.54" x2="-1.905" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-3.175" y1="-2.54" x2="-1.905" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="-1.905" y1="2.54" x2="-1.27" y2="1.905" width="0.1524" layer="21"/>
+<wire x1="-1.905" y1="-2.54" x2="-1.27" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="-3.81" y1="1.905" x2="-3.175" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-3.81" y1="-1.905" x2="-3.175" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="-0.635" y1="2.54" x2="0.635" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-0.635" y1="-2.54" x2="0.635" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="0.635" y1="2.54" x2="1.27" y2="1.905" width="0.1524" layer="21"/>
+<wire x1="0.635" y1="-2.54" x2="1.27" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="1.905" x2="-0.635" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="-1.905" x2="-0.635" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="1.905" y1="2.54" x2="3.175" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="1.905" y1="-2.54" x2="3.175" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="3.175" y1="2.54" x2="3.81" y2="1.905" width="0.1524" layer="21"/>
+<wire x1="3.175" y1="-2.54" x2="3.81" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="1.905" x2="1.905" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="-1.905" x2="1.905" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="4.445" y1="2.54" x2="5.715" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="4.445" y1="-2.54" x2="5.715" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="5.715" y1="2.54" x2="6.35" y2="1.905" width="0.1524" layer="21"/>
+<wire x1="5.715" y1="-2.54" x2="6.35" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="3.81" y1="1.905" x2="4.445" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="3.81" y1="-1.905" x2="4.445" y2="-2.54" width="0.1524" layer="21"/>
+<wire x1="-6.35" y1="1.905" x2="-6.35" y2="-1.905" width="0.1524" layer="21"/>
+<wire x1="6.35" y1="1.905" x2="6.35" y2="-1.905" width="0.1524" layer="21"/>
+<pad name="1" x="-2.54" y="-1.27" drill="1.016"/>
+<pad name="3" x="0" y="-1.27" drill="1.016" shape="octagon"/>
+<pad name="5" x="2.54" y="-1.27" drill="1.016" shape="octagon"/>
+<pad name="7" x="-5.08" y="-1.27" drill="1.016" shape="octagon"/>
+<pad name="9" x="5.08" y="-1.27" drill="1.016" shape="octagon"/>
+<pad name="2" x="-2.54" y="1.27" drill="1.016" shape="octagon"/>
+<pad name="4" x="0" y="1.27" drill="1.016" shape="octagon"/>
+<pad name="6" x="2.54" y="1.27" drill="1.016" shape="octagon"/>
+<pad name="8" x="-5.08" y="1.27" drill="1.016" shape="octagon"/>
+<pad name="10" x="5.08" y="1.27" drill="1.016" shape="octagon"/>
+<text x="-0.635" y="-4.191" size="1.27" layer="21" ratio="10">1</text>
+<text x="-6.985" y="-4.191" size="1.27" layer="21" ratio="10">7</text>
+<text x="6.604" y="0.635" size="1.27" layer="21" ratio="10">10</text>
+<text x="-6.35" y="2.921" size="1.27" layer="25" ratio="10">&gt;NAME</text>
+<text x="-1.27" y="-4.191" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="-2.794" y1="-1.524" x2="-2.286" y2="-1.016" layer="51"/>
+<rectangle x1="-0.254" y1="-1.524" x2="0.254" y2="-1.016" layer="51"/>
+<rectangle x1="2.286" y1="-1.524" x2="2.794" y2="-1.016" layer="51"/>
+<rectangle x1="-2.794" y1="1.016" x2="-2.286" y2="1.524" layer="51"/>
+<rectangle x1="-0.254" y1="1.016" x2="0.254" y2="1.524" layer="51"/>
+<rectangle x1="2.286" y1="1.016" x2="2.794" y2="1.524" layer="51"/>
+<rectangle x1="-5.334" y1="-1.524" x2="-4.826" y2="-1.016" layer="51"/>
+<rectangle x1="-5.334" y1="1.016" x2="-4.826" y2="1.524" layer="51"/>
+<rectangle x1="4.826" y1="-1.524" x2="5.334" y2="-1.016" layer="51"/>
+<rectangle x1="4.826" y1="1.016" x2="5.334" y2="1.524" layer="51"/>
+</package>
+</packages>
+</library>
 </libraries>
 <attributes>
 <attribute name="REV" value="C"/>
@@ -10130,7 +10195,7 @@ einem neuen Namen ab.</description>
 <attribute name="NAME" x="58.801" y="48.768" size="1.27" layer="25" ratio="10"/>
 <attribute name="VALUE" x="62.1299" y="46.99" size="0.02" layer="27"/>
 </element>
-<element name="AUDIO" library="con-lstb" library_urn="urn:adsk.eagle:library:162" package="MA03-2" package3d_urn="urn:adsk.eagle:package:8334/1" value="ma03-2" x="69.469" y="9.525" smashed="yes">
+<element name="AUDIO" library="trex_v31" package="MA05-2_AUDIO" value="MA05-2" x="69.469" y="9.525" smashed="yes">
 <attribute name="MF" value="" x="69.469" y="9.525" size="1.778" layer="27" display="off"/>
 <attribute name="MPN" value="" x="69.469" y="9.525" size="1.778" layer="27" display="off"/>
 <attribute name="NAME" x="65.659" y="12.446" size="1.27" layer="25" ratio="10"/>
@@ -13893,13 +13958,17 @@ einem neuen Namen ab.</description>
 <wire x1="54.25" y1="10.875" x2="54.2925" y2="10.795" width="0.3" layer="16"/>
 <wire x1="54.75" y1="14.375" x2="54.72375" y2="14.40125" width="0.3" layer="16"/>
 </signal>
-<signal name="D4">
+<signal name="D4/MIC_CLK">
+<contactref element="AUDIO" pad="8"/>
+<wire x1="47.9525" y1="26.807" x2="64.389" y2="10.795" width="0" layer="19" extent="1-16"/>
 <contactref element="X4" pad="1"/>
 <wire x1="48.2065" y1="26.553" x2="47.9525" y2="26.807" width="0.2032" layer="1" locked="yes"/>
 <wire x1="48.9049" y1="24.6888" x2="48.2065" y2="25.3872" width="0.2032" layer="1" locked="yes"/>
 <wire x1="48.2065" y1="25.3872" x2="48.2065" y2="26.553" width="0.2032" layer="1" locked="yes"/>
 </signal>
-<signal name="D5">
+<signal name="D5/MIC_DATA">
+<contactref element="AUDIO" pad="7"/>
+<wire x1="47.9525" y1="27.207" x2="64.389" y2="8.255" width="0" layer="19" extent="1-16"/>
 <contactref element="X4" pad="2"/>
 <wire x1="47.9525" y1="27.207" x2="47.9647" y2="27.1948" width="0.2" layer="1" locked="yes"/>
 <wire x1="47.9647" y1="27.1948" x2="48.45756875" y2="27.1948" width="0.2" layer="1" locked="yes"/>
@@ -14095,7 +14164,9 @@ einem neuen Namen ab.</description>
 <contactref element="U$3" pad="20"/>
 <wire x1="38.0619" y1="9.2456" x2="39.0525" y2="8.255" width="0.1778" layer="1"/>
 </signal>
-<signal name="D3">
+<signal name="D3/SPARE_IO">
+<contactref element="AUDIO" pad="9"/>
+<wire x1="46.6625" y1="25.507" x2="74.549" y2="8.255" width="0" layer="19" extent="1-16"/>
 <contactref element="X4" pad="80"/>
 </signal>
 <signal name="A0">

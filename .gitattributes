@@ -1,0 +1,7 @@
+# Fusion/EAGLE design files: keep exactly as exported (LF), diff as text
+*.sch text eol=lf
+*.brd text eol=lf
+
+# Run on Linux (Raspberry Pi)
+*.sh text eol=lf
+*.service text eol=lf

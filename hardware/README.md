@@ -12,6 +12,10 @@ release.
 | `Battery_Amp_Power.md` | Battery / amplifier / power notes |
 | `mspm0_seesaw/MSPM0_Seesaw_1616.md` | MSPM0G3507 drop-in replacement for the Adafruit ATtiny1616 Seesaw breakout (board rev 4.0) |
 | `mspm0_seesaw/netlists/` | Netlist spreadsheets for that board, rev 1.0 (unsuffixed) through rev 4.0 |
+| `boards/` | Fusion/EAGLE `.sch` + `.brd` for the daughterboard and the Fruit Jam-compatible base. Git history holds the v3.0 (2026-06-17) export, then the 2026-12-05 export, then the 3.1 changes |
+| `v3.1_audio_header.md` | 3.1 change: the AUDIO header grows to 2x5 for a PDM mic (pinout, GPIOs, what still needs routing) |
+| `tools/add_audio_mic_pins.py` | Script that made the 3.1 AUDIO header change in both board pairs |
+| `tools/check_sch_brd.py` | Schematic/board consistency check (parts, pad-to-net, classes) |
 
 ## Two separate version numbers
 
