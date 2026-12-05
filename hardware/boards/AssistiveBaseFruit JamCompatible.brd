@@ -9944,7 +9944,7 @@ einem neuen Namen ab.</description>
 <attribute name="NAME" x="37.5285" y="21.5265" size="0.8128" layer="25" font="vector" ratio="18" rot="R270"/>
 <attribute name="VALUE" x="38.1" y="24.511" size="1.016" layer="27" font="vector" rot="R90"/>
 </element>
-<element name="U3" library="microbuilder" package="SOIC8_208MIL" value="AP6404" x="33.401" y="16.256" smashed="yes" rot="R270">
+<element name="U3" library="microbuilder" package="SOIC8_208MIL" value="AP6404 / APS1604M-3SQR-SN / AP Memory APS6404L-3SQN-SN" base_value="AP6404 / APS1604M-3SQR-SN / AP Memory APS6404L-3SQN-SN" x="33.401" y="16.256" smashed="yes" rot="R270">
 <attribute name="NAME" x="34.036" y="18.161" size="0.8128" layer="25" ratio="18" rot="R270"/>
 <attribute name="VALUE" x="35.7505" y="13.5255" size="1.016" layer="27" font="vector" rot="R180"/>
 </element>
@@ -10150,6 +10150,14 @@ einem neuen Namen ab.</description>
 <attribute name="VALUE" x="31.4325" y="13.716" locked="yes" size="1.27" layer="27" ratio="10" rot="R180"/>
 <attribute name="VENDOR" value="" x="61.9125" y="8.255" locked="yes" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="VPN" value="" x="61.9125" y="8.255" locked="yes" size="1.778" layer="27" rot="R180" display="off"/>
+</element>
+<element name="R1" library="microbuilder" package="0603-NO" value="10K" x="70.9168" y="4.5466" smashed="yes">
+<attribute name="NAME" x="72.6948" y="4.4196" size="0.8128" layer="25" font="vector" ratio="18"/>
+<attribute name="VALUE" x="72.6948" y="3.7846" size="0.4064" layer="27" font="vector" ratio="10"/>
+</element>
+<element name="R8" library="microbuilder" package="0603-NO" value="10K" x="70.9168" y="2.9718" smashed="yes">
+<attribute name="NAME" x="72.6948" y="2.8448" size="0.8128" layer="25" font="vector" ratio="18"/>
+<attribute name="VALUE" x="72.6948" y="2.2098" size="0.4064" layer="27" font="vector" ratio="10"/>
 </element>
 </elements>
 <signals>
@@ -12415,8 +12423,7 @@ einem neuen Namen ab.</description>
 <wire x1="49.9745" y1="32.8295" x2="49.94275" y2="32.8295" width="0.4064" layer="1"/>
 <wire x1="49.94275" y1="32.8295" x2="49.94275" y2="32.54375" width="0.3048" layer="1"/>
 <wire x1="49.94275" y1="32.54375" x2="49.806" y2="32.407" width="0.2032" layer="1"/>
-<wire x1="60.5499" y1="11.36635" x2="60.151775" y2="10.968225" width="0.4064" layer="16"/>
-<wire x1="60.151775" y1="10.968225" x2="59.97855" y2="10.795" width="0.4064" layer="16"/>
+<wire x1="60.5499" y1="11.36635" x2="59.97855" y2="10.795" width="0.4064" layer="16"/>
 <wire x1="14.671" y1="37.145" x2="13.97" y2="37.846" width="0.4064" layer="1"/>
 <wire x1="14.671" y1="36.068" x2="14.671" y2="37.145" width="0.4064" layer="1"/>
 <wire x1="16.51" y1="33.02" x2="19.0255" y2="33.02" width="0.4064" layer="1"/>
@@ -12456,7 +12463,6 @@ einem neuen Namen ab.</description>
 <contactref element="U$3" pad="4"/>
 <contactref element="U$3" pad="29"/>
 <contactref element="U$3" pad="30"/>
-<wire x1="60.151775" y1="10.968225" x2="59.97855" y2="10.795" width="0.4064" layer="16"/>
 <wire x1="59.97855" y1="10.795" x2="59.3725" y2="10.795" width="0.4064" layer="16"/>
 <wire x1="59.3725" y1="10.795" x2="59.3725" y2="8.255" width="0.4064" layer="16"/>
 <wire x1="24.4475" y1="12.7" x2="26.3525" y2="10.795" width="0.3048" layer="16"/>
@@ -12493,7 +12499,13 @@ einem neuen Namen ab.</description>
 <wire x1="73.1285" y1="7.533" x2="73.1285" y2="7.3406" width="0.4064" layer="16"/>
 <wire x1="71.9855" y1="6.223" x2="73.1031" y2="7.3406" width="0.6096" layer="1"/>
 <wire x1="73.1031" y1="7.3406" x2="73.1285" y2="7.3406" width="0.6096" layer="1"/>
-<wire x1="61.4045" y1="6.223" x2="71.9855" y2="6.223" width="0.6096" layer="1"/>
+<wire x1="61.4045" y1="6.223" x2="68.58" y2="6.223" width="0.6096" layer="1"/>
+<contactref element="R1" pad="1"/>
+<contactref element="R8" pad="1"/>
+<wire x1="68.58" y1="6.223" x2="71.9855" y2="6.223" width="0.6096" layer="1"/>
+<wire x1="70.0668" y1="2.9718" x2="70.0668" y2="4.5466" width="0.3048" layer="1"/>
+<wire x1="70.0668" y1="4.5466" x2="70.0668" y2="4.7362" width="0.3048" layer="1"/>
+<wire x1="70.0668" y1="4.7362" x2="68.58" y2="6.223" width="0.3048" layer="1"/>
 </signal>
 <signal name="A3">
 <contactref element="X4" pad="54"/>
@@ -13243,6 +13255,9 @@ einem neuen Namen ab.</description>
 <wire x1="54.375" y1="8.125" x2="54.3082" y2="8.0582" width="0.3" layer="16"/>
 <via x="74" y="19.25" extent="1-16" drill="0.3937">
 </via>
+<contactref element="R1" pad="2"/>
+<wire x1="71.7668" y1="4.5466" x2="73.3933" y2="4.5466" width="0.3" layer="1"/>
+<wire x1="73.3933" y1="4.5466" x2="74.5109" y2="3.429" width="0.3" layer="1"/>
 </signal>
 <signal name="SDA">
 <contactref element="CONN1" pad="3"/>
@@ -13258,8 +13273,6 @@ einem neuen Namen ab.</description>
 <wire x1="70.814646875" y1="22.212853125" x2="72.631853125" y2="22.212853125" width="0.2032" layer="1"/>
 <wire x1="68.5131" y1="24.5144" x2="70.814646875" y2="22.212853125" width="0.2032" layer="1"/>
 <via x="72.631853125" y="22.212853125" extent="1-16" drill="0.3937">
-</via>
-<via x="73.533" y="3.429" extent="1-16" drill="0.3937">
 </via>
 <wire x1="67.944984375" y1="40.132" x2="72.73831875" y2="40.132" width="0.2032" layer="16"/>
 <wire x1="72.73831875" y1="40.132" x2="76.835" y2="36.03531875" width="0.2032" layer="16"/>
@@ -13284,9 +13297,8 @@ einem neuen Namen ab.</description>
 <wire x1="72.517" y1="23.59118125" x2="72.517" y2="22.32770625" width="0.2032" layer="16"/>
 <wire x1="73.152" y1="3.81" x2="71.69925" y2="3.81" width="0.2032" layer="16"/>
 <wire x1="71.69925" y1="3.81" x2="70.67385" y2="4.8354" width="0.2032" layer="16"/>
-<wire x1="53.2003" y1="7.0697625" x2="53.02678125" y2="7.24328125" width="0.2032" layer="16"/>
 <wire x1="53.2003" y1="5.8862375" x2="53.2003" y2="7.0697625" width="0.2032" layer="16"/>
-<wire x1="53.02678125" y1="7.24328125" x2="52.0150625" y2="8.255" width="0.2032" layer="16"/>
+<wire x1="53.2003" y1="7.0697625" x2="52.0150625" y2="8.255" width="0.2032" layer="16"/>
 <wire x1="70.67385" y1="4.8354" x2="58.8673625" y2="4.8354" width="0.2032" layer="16"/>
 <wire x1="58.8673625" y1="4.8354" x2="58.8513625" y2="4.8514" width="0.2032" layer="16"/>
 <wire x1="54.2351375" y1="4.8514" x2="53.2003" y2="5.8862375" width="0.2032" layer="16"/>
@@ -13301,6 +13313,12 @@ einem neuen Namen ab.</description>
 <wire x1="52" y1="8.25" x2="52.0150625" y2="8.255" width="0.3" layer="16"/>
 <via x="82" y="19.375" extent="1-16" drill="0.3937">
 </via>
+<contactref element="R8" pad="2"/>
+<via x="73.50728125" y="3.40328125" extent="1-16" drill="0.3937">
+</via>
+<wire x1="73.533" y1="3.429" x2="73.50728125" y2="3.40328125" width="0.2032" layer="16"/>
+<wire x1="73.50728125" y1="3.40328125" x2="73.0758" y2="2.9718" width="0.3" layer="1"/>
+<wire x1="73.0758" y1="2.9718" x2="71.7668" y2="2.9718" width="0.3" layer="1"/>
 </signal>
 <signal name="SDIO_DAT1">
 <contactref element="X1" pad="8"/>

@@ -14725,7 +14725,7 @@ W = angled&lt;p&gt;
 <part name="C4" library="microbuilder" deviceset="CAP_CERAMIC" device="0603_NO" value="2.2uF"/>
 <part name="U$41" library="microbuilder" deviceset="GND" device=""/>
 <part name="U$42" library="microbuilder" deviceset="3.3V" device=""/>
-<part name="U3" library="microbuilder" deviceset="SPIFLASH_8PIN" device="208MIL" value="AP6404"/>
+<part name="U3" library="microbuilder" deviceset="SPIFLASH_8PIN" device="208MIL" value="AP6404 / APS1604M-3SQR-SN / AP Memory APS6404L-3SQN-SN"/>
 <part name="U$43" library="microbuilder" deviceset="GND" device=""/>
 <part name="R6" library="microbuilder" deviceset="RESISTOR" device="_0603_NOOUT" value="10K"/>
 <part name="U$44" library="microbuilder" deviceset="3.3V" device=""/>
@@ -14804,6 +14804,8 @@ W = angled&lt;p&gt;
 <part name="SJ1" library="SparkFun-Retired" library_urn="urn:adsk.eagle:library:533" deviceset="SOLDERJUMPER_2WAY" device="W" package3d_urn="urn:adsk.eagle:package:41385987/1"/>
 <part name="AUDIO" library="con-lstb" library_urn="urn:adsk.eagle:library:162" deviceset="MA03-2" device="" package3d_urn="urn:adsk.eagle:package:8334/1" value="ma03-2"/>
 <part name="U$3" library="ModifidiedCon" library_urn="urn:adsk.wipprod:fs.file:vf.4TXDAZ3qRxS9fWAHjiZTdw" deviceset="MA16-2" device=""/>
+<part name="R1" library="microbuilder" deviceset="RESISTOR" device="_0603_NOOUT" value="10K"/>
+<part name="R8" library="microbuilder" deviceset="RESISTOR" device="_0603_NOOUT" value="10K"/>
 </parts>
 <sheets>
 <sheet>
@@ -14934,8 +14936,8 @@ common connector</text>
 <instance part="GND33" gate="1" x="350.52" y="215.9" smashed="yes" rot="R270">
 <attribute name="VALUE" x="347.98" y="218.44" size="1.778" layer="96" rot="R270"/>
 </instance>
-<instance part="U$14" gate="G$1" x="345.44" y="220.98" smashed="yes">
-<attribute name="VALUE" x="343.916" y="221.996" size="1.27" layer="96"/>
+<instance part="U$14" gate="G$1" x="345.44" y="223.52" smashed="yes">
+<attribute name="VALUE" x="343.916" y="224.536" size="1.27" layer="96"/>
 </instance>
 <instance part="CONN1" gate="G$2" x="355.6" y="215.9" smashed="yes" rot="R90"/>
 <instance part="CONN1" gate="G$3" x="358.14" y="215.9" smashed="yes" rot="R90"/>
@@ -15358,6 +15360,14 @@ common connector</text>
 <attribute name="VALUE" x="340.36" y="147.32" size="1.778" layer="96" rot="R180"/>
 <attribute name="NAME" x="340.36" y="100.838" size="1.778" layer="95" rot="R180"/>
 </instance>
+<instance part="R1" gate="G$1" x="335.28" y="213.36" smashed="yes" rot="R270">
+<attribute name="NAME" x="336.7786" y="217.17" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="336.042" y="212.09" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="R8" gate="G$1" x="340.36" y="215.9" smashed="yes" rot="R270">
+<attribute name="NAME" x="341.8586" y="219.71" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="341.122" y="214.63" size="1.778" layer="96" rot="R90"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -15691,9 +15701,16 @@ common connector</text>
 </segment>
 <segment>
 <pinref part="U$14" gate="G$1" pin="3.3V"/>
-<wire x1="345.44" y1="218.44" x2="345.44" y2="213.36" width="0.1524" layer="91"/>
+<wire x1="345.44" y1="220.98" x2="345.44" y2="213.36" width="0.1524" layer="91"/>
 <pinref part="CONN1" gate="G$1" pin="V+"/>
 <wire x1="345.44" y1="213.36" x2="363.22" y2="213.36" width="0.1524" layer="91"/>
+<pinref part="R1" gate="G$1" pin="1"/>
+<wire x1="335.28" y1="218.44" x2="335.28" y2="220.98" width="0.1524" layer="91"/>
+<wire x1="335.28" y1="220.98" x2="340.36" y2="220.98" width="0.1524" layer="91"/>
+<pinref part="R8" gate="G$1" pin="1"/>
+<wire x1="340.36" y1="220.98" x2="345.44" y2="220.98" width="0.1524" layer="91"/>
+<junction x="345.44" y="220.98"/>
+<junction x="340.36" y="220.98"/>
 </segment>
 <segment>
 <pinref part="C25" gate="G$1" pin="1"/>
@@ -16379,7 +16396,8 @@ common connector</text>
 <segment>
 <pinref part="CONN1" gate="G$1" pin="SCL"/>
 <label x="345.44" y="208.28" size="1.778" layer="95"/>
-<wire x1="340.36" y1="208.28" x2="363.22" y2="208.28" width="0.1524" layer="91"/>
+<wire x1="363.22" y1="208.28" x2="335.28" y2="208.28" width="0.1524" layer="91"/>
+<pinref part="R1" gate="G$1" pin="2"/>
 </segment>
 <segment>
 <pinref part="X4" gate="G$1" pin="CS0/RX1/SCL0/PWM2B/GPIO21"/>
@@ -16399,6 +16417,7 @@ common connector</text>
 <pinref part="CONN1" gate="G$1" pin="SDA"/>
 <label x="345.44" y="210.82" size="1.778" layer="95"/>
 <wire x1="363.22" y1="210.82" x2="340.36" y2="210.82" width="0.1524" layer="91"/>
+<pinref part="R8" gate="G$1" pin="2"/>
 </segment>
 <segment>
 <pinref part="X4" gate="G$1" pin="MISO0/TX1/SDA0/PWM2A/GPIO20"/>
